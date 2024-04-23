@@ -58,11 +58,11 @@ $ mint install techinpark/ios_privacy_manifest_scanner
 
    command-line 모드에서 저장 후 종료 (:wq) 를 한 뒤, // ESC 눌러서 nomal mode인 상태
 
-    :q    // 종료
-    :w    // 저장
-    :wq   // 저장 후 종료
-    :q!   // 저장하지 않고 종료
-    :wq!  // 강제로 저장 후 종료
+    :q    // 종료  
+    :w    // 저장  
+    :wq   // 저장 후 종료  
+    :q!   // 저장하지 않고 종료  
+    :wq!  // 강제로 저장 후 종료  
 
 6. 업데이트 한 내용을 적용하기 위해 source 명령어 사용.
 
