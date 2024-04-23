@@ -4,7 +4,7 @@
 
 [공식문서](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api) 를 참고
 
-친절하게도 fernando님이 Privacy-scanner를 만들어 배포해주셨다. 
+친절하게도 fernando님께서 Privacy-scanner를 만들어 배포해주셨다. 
 
 https://github.com/techinpark/ios_privacy_manifest_scanner
 
